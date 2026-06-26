@@ -189,3 +189,4 @@ export default function ChatPage() {
     </div>
   );
 }
+// not sure why
